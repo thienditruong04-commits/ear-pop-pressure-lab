@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Why do your ears pop on a plane or in a fast elevator?</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 14px 52px;
+      background-color: #eaf4ff;
+      background-image:
+        linear-gradient(to right, rgba(37, 99, 235, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(37, 99, 235, 0.08) 1px, transparent 1px);
+      background-size: 24px 24px;
+      color: #0f243e;
+      font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+      line-height: 1.62;
+    }
+
+    .sheet {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 2px solid #1d4ed8;
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 7px 7px 0 #bfdbfe;
+    }
+
+    .top-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .pill {
+      background: #dbeafe;
+      color: #1e40af;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .pill.sun {
+      background: #fef08a;
+      color: #854d0e;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 29px;
+      line-height: 1.2;
+      color: #0c1f3a;
+    }
+
+    .lead {
+      margin: 0 0 18px;
+      font-size: 16px;
+      color: #334155;
+    }
+
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 20px;
+      color: #1e3a8a;
+      border-left: 5px solid #2563eb;
+      padding-left: 10px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      font-size: 15.5px;
+    }
+
+    .note {
+      background: #eff6ff;
+      border: 1.5px dashed #3b82f6;
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin: 14px 0;
+      font-size: 14.5px;
+    }
+
+    .game {
+      border: 2px solid #1e3a8a;
+      border-radius: 14px;
+      padding: 16px;
+      margin: 14px 0 22px;
+      background: #f8fbff;
+    }
+
+    .g-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .badge {
+      background: #fef9c3;
+      border: 1.5px solid #1e3a8a;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+    }
+
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    button {
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 11px 14px;
+      border: 2px solid #1e3a8a;
+      border-radius: 10px;
+      background: #ffffff;
+      color: #0f243e;
+      cursor: pointer;
+    }
+
+    button:active { transform: translateY(2px); }
+    button.active { background: #bfdbfe; }
+    button.big {
+      width: 100%;
+      padding: 15px;
+      font-size: 16px;
+      background: #fef08a;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: #2563eb;
+      cursor: pointer;
+      margin: 6px 0 10px;
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      border: 2px solid #1e3a8a;
+      border-radius: 10px;
+      background: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .status {
+      font-size: 14px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 8px 10px;
+      color: #1e293b;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .choice {
+      border: 2px solid #1e3a8a;
+      border-radius: 12px;
+      padding: 14px 10px;
+      text-align: center;
+      font-weight: 700;
+      background: #ffffff;
+      cursor: pointer;
+    }
+
+    .choice:hover { background: #dbeafe; }
+
+    .wrap-up {
+      margin-top: 24px;
+      padding: 16px;
+      border-radius: 12px;
+      background: #dbeafe;
+      border: 2px solid #1e3a8a;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="top-pills">
+      <span class="pill">daytime blueprint</span>
+      <span class="pill sun">5 mini-games</span>
+      <span class="pill">air pressure &amp; ears</span>
+    </div>
+
+    <h1>Why do your ears pop on a plane or in a fast elevator?</h1>
+    <p class="lead">
+      A few seconds after takeoff—or right as a glass elevator rockets up a tower—your hearing
+      gets muffled, then suddenly <i>POP</i>. Nothing actually broke inside your head. You just
+      felt a tiny tug-of-war between outside air and trapped air.
+    </p>
+
+    <p>
+      Behind your eardrum sits a small pocket called the <b>middle ear</b>. It stays comfortable
+      when the air pressure inside matches the air pressure outside. A narrow passage called the
+      <b>Eustachian tube</b> connects that pocket to the back of your throat so pressure can leak
+      in or out.
+    </p>
+
+    <!-- GAME 1 -->
+    <h2>1. Climb higher, watch the drum bow out</h2>
+    <p>
+      Air gets thinner the higher you go. Drag the altitude slider and watch outside pressure drop
+      while the trapped pocket inside your ear pushes outward.
+    </p>
+
+    <div class="game">
+      <div class="g-top">
+        <span>Game 1: Altitude slider</span>
+        <span class="badge" id="g1Alt">0 m (Ground)</span>
+      </div>
+      <input id="g1Slider" type="range" min="0" max="10000" step="250" value="0">
+      <canvas id="g1Canvas" width="640" height="130"></canvas>
+      <div class="status" id="g1Status">Balanced! Inside and outside pressure match.</div>
+    </div>
+
+    <!-- GAME 2 -->
+    <h2>2. Open the secret pressure valve</h2>
+    <p>
+      Yawning, swallowing, or chewing pulls muscles that briefly crack the Eustachian tube open.
+      Tap the release button to equalize the bulge.
+    </p>
+
+    <div class="game">
+      <div class="g-top">
+        <span>Game 2: Equalize!</span>
+        <span class="badge" id="g2Bulge">Bulge: 0%</span>
+      </div>
+      <div class="row">
+        <button id="g2Climb" type="button" style="flex:1">✈️ Climb (+30% bulge)</button>
+        <button id="g2Swallow" class="active" type="button" style="flex:1">😮‍💨 Swallow / Yawn (-35%)</button>
+      </div>
+      <canvas id="g2Canvas" width="640" height="80"></canvas>
+      <div class="status" id="g2Status">Tap Climb to feel the stuffiness, then Swallow/Yawn for the POP.</div>
+    </div>
+
+    <div class="note">
+      <b>Why descending hurts more than climbing:</b> Going up lets trapped air leak out pretty
+      easily. Coming back down packs denser air into the cabin, which can pinch the tube shut if
+      you're already congested.
+    </div>
+
+    <!-- GAME 3 -->
+    <h2>3. Plane vs. tall elevator</h2>
+    <p>
+      Both change altitude, just at totally different scales. Switch modes to compare how fast the
+      pressure shift hits.
+    </p>
+
+    <div class="game">
+      <div class="g-top">
+        <span>Game 3: Vehicle switch</span>
+        <span class="badge" id="g3Mode">Airliner</span>
+      </div>
+      <div class="row">
+        <button id="mPlane" class="active" type="button" style="flex:1">🛫 Airliner (~10 km)</button>
+        <button id="mElev" type="button" style="flex:1">🛗 Skyscraper lift (~400 m)</button>
+      </div>
+      <div class="status" id="g3Status">Cabins are pressurized to roughly 2,000–2,400 m equivalent, so you still feel the climb.</div>
+    </div>
+
+    <!-- GAME 4 -->
+    <h2>4. Chip bag test (visual twin)</h2>
+    <p>
+      A sealed snack bag on a mountain road does the exact same thing as your middle ear. Tap which
+      bag is at high altitude.
+    </p>
+
+    <div class="game">
+      <div class="g-top">
+        <span>Game 4: Spot the high-altitude bag</span>
+        <span class="badge" id="g4Score">Score: 0</span>
+      </div>
+      <div class="grid-2">
+        <div class="choice" data-bag="puff">🎈 Puffy tight bag</div>
+        <div class="choice" data-bag="flat">📦 Flat room-pressure bag</div>
+      </div>
+      <div class="status" id="g4Status">Pick the bag feeling lower outside air pressure.</div>
+    </div>
+
+    <!-- GAME 5 -->
+    <h2>5. Smooth landing checklist</h2>
+    <p>
+      Tap the 3 habits that keep the Eustachian tube happy during descent.
+    </p>
+
+    <div class="game">
+      <div class="g-top">
+        <span>Game 5: Descent habits</span>
+        <span class="badge" id="g5Done">0 / 3 checked</span>
+      </div>
+      <div class="row">
+        <button class="habit" type="button">💧 Sip water on descent</button>
+        <button class="habit" type="button">🥱 Fake a big yawn</button>
+        <button class="habit" type="button">😴 Sleep straight through landing</button>
+      </div>
+      <div class="status" id="g5Status">Check the helpful ones (sleeping skips swallowing, which makes popping harder).</div>
+    </div>
+
+    <div class="wrap-up">
+      <b>Bottom line:</b> That "pop" is literally a tiny puff of air balancing your eardrum so
+      sound waves can vibrate cleanly again.
+    </div>
+  </div>
+
+  <script>
+    // GAME 1: Altitude eardrum canvas
+    const g1Slider = document.getElementById("g1Slider");
+    const g1C = document.getElementById("g1Canvas");
+    const g1Ctx = g1C.getContext("2d");
+
+    function drawG1() {
+      const alt = Number(g1Slider.value);
+      document.getElementById("g1Alt").textContent = alt.toLocaleString() + " m";
+      const bend = (alt / 10000) * 28;
+
+      g1Ctx.clearRect(0, 0, g1C.width, g1C.height);
+      g1Ctx.fillStyle = alt > 5000 ? "#dbeafe" : "#f8fafc";
+      g1Ctx.fillRect(0, 0, g1C.width, g1C.height);
+
+      // Ear canal wall
+      g1Ctx.fillStyle = "#fde68a";
+      g1Ctx.fillRect(60, 24, 210, 82);
+      g1Ctx.fillStyle = "#fee2e2";
+      g1Ctx.fillRect(370, 24, 210, 82);
+
+      // Curved eardrum
+      g1Ctx.strokeStyle = "#1e3a8a";
+      g1Ctx.lineWidth = 5;
+      g1Ctx.beginPath();
+      g1Ctx.moveTo(320, 24);
+      g1Ctx.quadraticCurveTo(320 + bend, 65, 320, 106);
+      g1Ctx.stroke();
+
+      g1Ctx.fillStyle = "#0f243e";
+      g1Ctx.font = "bold 12px sans-serif";
+      g1Ctx.fillText("Outside air (drops)", 74, 44);
+      g1Ctx.fillText("Middle ear pocket", 384, 44);
+
+      document.getElementById("g1Status").textContent = bend < 6
+        ? "Nearly balanced — eardrum sits straight."
+        : bend < 18
+          ? "Noticeable outward bow — muffled hearing starting."
+          : "Strong outward push — time to swallow or yawn!";
+    }
+    g1Slider.addEventListener("input", drawG1);
+    drawG1();
+
+    // GAME 2: Bulge & equalize
+    const g2C = document.getElementById("g2Canvas");
+    const g2Ctx = g2C.getContext("2d");
+    let bulge = 0;
+
+    function drawG2() {
+      document.getElementById("g2Bulge").textContent = "Bulge: " + bulge + "%";
+      g2Ctx.clearRect(0, 0, g2C.width, g2C.height);
+      const w = Math.max(12, (bulge / 100) * (g2C.width - 24));
+      g2Ctx.fillStyle = bulge > 60 ? "#f97316" : "#3b82f6";
+      g2Ctx.fillRect(12, 24, w, 32);
+      g2Ctx.strokeStyle = "#1e3a8a";
+      g2Ctx.strokeRect(12, 24, g2C.width - 24, 32);
+    }
+
+    document.getElementById("g2Climb").addEventListener("click", () => {
+      bulge = Math.min(100, bulge + 30);
+      drawG2();
+      document.getElementById("g2Status").textContent = "Cabin pressure dipped — trapped air is pushing out.";
+    });
+
+    document.getElementById("g2Swallow").addEventListener("click", () => {
+      const prev = bulge;
+      bulge = Math.max(0, bulge - 35);
+      drawG2();
+      document.getElementById("g2Status").textContent = prev > 0
+        ? "POP! Eustachian tube opened and released pressure."
+        : "Already equalized.";
+    });
+    drawG2();
+
+    // GAME 3: Vehicle toggle
+    document.getElementById("mPlane").addEventListener("click", () => {
+      document.getElementById("mPlane").classList.add("active");
+      document.getElementById("mElev").classList.remove("active");
+      document.getElementById("g3Mode").textContent = "Airliner";
+      document.getElementById("g3Status").textContent = "Cabins are pressurized to roughly 2,000–2,400 m equivalent, so you still feel the climb.";
+    });
+    document.getElementById("mElev").addEventListener("click", () => {
+      document.getElementById("mElev").classList.add("active");
+      document.getElementById("mPlane").classList.remove("active");
+      document.getElementById("g3Mode").textContent = "Skyscraper lift";
+      document.getElementById("g3Status").textContent = "Fast vertical speed over a few hundred meters gives a quick, brief pop.";
+    });
+
+    // GAME 4: Chip bag quiz
+    let g4S = 0;
+    document.querySelectorAll(".choice").forEach(el => {
+      el.addEventListener("click", () => {
+        if (el.dataset.bag === "puff") {
+          g4S++;
+          document.getElementById("g4Score").textContent = "Score: " + g4S;
+          document.getElementById("g4Status").textContent = "Right! Lower outside pressure lets the sealed air inside expand.";
+        } else {
+          g4S = 0;
+          document.getElementById("g4Score").textContent = "Score: 0";
+          document.getElementById("g4Status").textContent = "That one matches ground pressure — try the puffy bag!";
+        }
+      });
+    });
+
+    // GAME 5: Habits
+    let checked = 0;
+    document.querySelectorAll(".habit").forEach((btn, idx) => {
+      btn.addEventListener("click", () => {
+        if (idx === 2) {
+          document.getElementById("g5Status").textContent = "Sleeping is the tricky one — you don't swallow as often to clear the tube.";
+          return;
+        }
+        if (!btn.classList.contains("active")) {
+          btn.classList.add("active");
+          checked++;
+          document.getElementById("g5Done").textContent = checked + " / 3 checked";
+          document.getElementById("g5Status").textContent = checked === 2
+            ? "Nice! Those two actually help open the tube on descent."
+            : "Good pick — one more helpful habit left.";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
